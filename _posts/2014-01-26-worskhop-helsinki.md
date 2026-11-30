@@ -21,7 +21,7 @@ Population / Claire de Lune.
 ----------------------------
 <div class="by">Eero Pitkanen</div>
 
-My main inspiration was an Illustrator script I saw years ago by [Hiroyuki Sato] (http://shspage.com/aijs/en/#dance) and wanted to create something similar in NodeBox, so I took one of my older illustrations and decomposed it to color palettes, and different shapes. Then I created a network of nodes that allow different transformations and combinations of those via dozen of randomized parameters, like width, height, sleeve length, hair style etc.
+My main inspiration was an Illustrator script I saw years ago by [Hiroyuki Sato](http://shspage.com/aijs/en/#dance) and wanted to create something similar in NodeBox, so I took one of my older illustrations and decomposed it to color palettes, and different shapes. Then I created a network of nodes that allow different transformations and combinations of those via dozen of randomized parameters, like width, height, sleeve length, hair style etc.
 
 Smaller side-experiments included a crude dynamic grid-based type generator, a midi-file visualization (Clair De Lune by Debussy) and a grid-based painting tool.
 

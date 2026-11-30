@@ -12,7 +12,7 @@ images:
   - gallery/workshop_helsinki_2013_6.png
 ---
 
-We did a workshop at [Aalto University - Finland - Helsinki] (http://www.aalto.fi/en/) from 4 till 8 march 2013. Participants were a selection of students from graphic design and media arts. The focus was on data visualization.
+We did a workshop at [Aalto University - Finland - Helsinki](http://www.aalto.fi/en/) from 4 till 8 march 2013. Participants were a selection of students from graphic design and media arts. The focus was on data visualization.
 
 Below are some of the final results. To see the process you can visit the [workshop blog](http://workshops.nodebox.net/2013-helsinki/).
 
@@ -20,7 +20,7 @@ Days of the Tentacle
 -----------------------
 <div class="by">Toni Enstrom</div>
 
-The idea here was to use data from the walkthrough instructions of a classic 2d adventure game to build a poster visualization out of that. The result is a walkthrough guide to the adventure game ["Day of the Tentacle"] (http://en.wikipedia.org/wiki/Day_of_the_Tentacle).
+The idea here was to use data from the walkthrough instructions of a classic 2d adventure game to build a poster visualization out of that. The result is a walkthrough guide to the adventure game ["Day of the Tentacle"](http://en.wikipedia.org/wiki/Day_of_the_Tentacle).
 
 The reading of the visualization starts from the gap in the circle, and continues clockwise, line by line. each line tells three things: 
 (1) which playable character does  

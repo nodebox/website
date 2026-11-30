@@ -192,6 +192,7 @@ small, figcaption, .caption, .meta, .post-date { font-size: var(--text-small); l
 .article-body video { display: block; width: 100%; margin: var(--space-4) 0 var(--space-2); }
 #content .article-body img { margin: var(--space-4) auto var(--space-2); }
 .article-body figure { margin: 0 0 var(--space-4); }
+.article-body .by { margin: calc(-1 * var(--space-2)) 0 var(--space-4); font-style: italic; color: var(--muted); }
 .article-end { display: flex; justify-content: space-between; gap: var(--space-3); border-top: 1px solid var(--line); margin-top: var(--space-6); padding-top: var(--space-3); font-size: var(--text-control); }
 .page-heading h1 { margin-top: 0; }
 .page-layout.has-aside { display: grid; grid-template-columns: minmax(0, 1fr) 280px; gap: var(--space-5); }
