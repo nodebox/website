@@ -4,6 +4,15 @@ section: blog
 ---
 <article class="journal-article">
   <div class="article-heading"><a class="article-back" href="/blog/">← Blog</a><p class="meta">{{ page.date | date_to_string }}</p><h1>{{ title }}</h1></div>
-  <div class="article-body">{{ content }}</div>
+  <div class="article-body">{{ content }}
+  {% for image in images %}
+    {% assign image_parts = image | size %}
+    {% if image_parts == 2 %}
+      <figure><img src="/media/{{ image[0] }}" alt="{{ image[1] }}" loading="lazy"><figcaption>{{ image[1] }}</figcaption></figure>
+    {% else %}
+      <figure><img src="/media/{{ image }}" alt="{{ title }}" loading="lazy"></figure>
+    {% endif %}
+  {% endfor %}
+  </div>
   <div class="article-end"><a href="/blog/">← All blog posts</a><a href="https://forum.nodebox.net/">Discuss on the forum ↗</a></div>
 </article>
